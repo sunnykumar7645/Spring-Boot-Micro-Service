@@ -1,0 +1,60 @@
+Kundan JGI: Html vs HTML5
+Markup language, dynamic language 
+Regular expression with practical online compiler
+Div tag,img tag elements
+i tag vs em tag
+Head tag ,Meta tag
+Br tag , Emil farmat Syntex
+Anchar tag ,
+Css different types,
+Inline vs block elements
+Viability:none
+Display:none
+[10:33 pm, 22/02/2024] Kundan JGI: [22/11, 4:40 PM] Arjun Singh: Html
+Semantic html
+Html/html5
+Span 
+Make form 
+Canvas
+types of links in HTML
+
+
+
+
+-)Css
+Change text color
+Z-index.
+Types of selectors
+Visibility:hidden and display: none
+
+->Javascript
+What is js and jscript
+What is NAN.
+What is data type.
+How many type function is js.
+*Regular Expression
+== & ===
+types of URL
+
+
+
+
+
+Puzzle->
+A scooty which can run 5 km with every tyre so haw much it will run max?
+
+A cake is there you have to cut it into 8 pieces with the 3 cut so how will you cut it?
+[22/11, 4:40 PM] Arjun Singh: 2nd round:
+tell me about yourself?
+ask me about and did you created form for this so how will you send data?
+what is get and post?
+Tell me about regular expression
+wright regExp for date formate and why we use * and + in regExp?
+Tell me about your previous experience?
+why did you left you previous job?
+why do you want to join us?
+can you relocate?
+
+2 puzzle:
+a cut it into 8 pieces with the three cut 
+I a monkey climb on a 20fit bombo he climp 3 fit into 1 hour and get back 2fit so what time it will take.
